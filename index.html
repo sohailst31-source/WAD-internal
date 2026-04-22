@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product CRUD App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Product Management</h1>
+    
+    <!-- Create Form -->
+    <section>
+      <h2>Add Product</h2>
+      <form id="productForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="number" id="price" placeholder="Price" step="0.01" min="0" required>
+        <textarea id="description" placeholder="Description"></textarea>
+        <button type="submit">Add Product</button>
+      </form>
+    </section>
+
+    <!-- Edit Form (hidden initially) -->
+    <section id="editSection" style="display: none;">
+      <h2>Edit Product</h2>
+      <form id="editForm">
+        <input type="hidden" id="editId">
+        <input type="text" id="editName" required>
+        <input type="number" id="editPrice" step="0.01" min="0" required>
+        <textarea id="editDescription"></textarea>
+        <button type="submit">Update</button>
+        <button type="button" id="cancelEdit">Cancel</button>
+      </form>
+    </section>
+
+    <!-- Products List -->
+    <section>
+      <h2>Products</h2>
+      <button id="refresh">Refresh List</button>
+      <div id="productsList"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
